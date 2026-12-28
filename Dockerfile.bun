@@ -64,9 +64,9 @@ RUN bun run build
 # values is src/lib/network/psiphon/regionhopRelease.json; the upstream project
 # publishes no checksums, so the hashes are recorded in-repo and
 # tests/unit/regionhop-release-pin.test.js fails if these ARGs drift from it.
-ARG REGIONHOP_VERSION=v1.27.0
-ARG REGIONHOP_SHA256_AMD64=ff309a82f54500feb4a200590022a9ea4e8cd22de074f4cc332ed159723c5f77
-ARG REGIONHOP_SHA256_ARM64=88ef27ca2ddb5cc33f3bfccd4732bbd7bca31039e7b9d6c25586b7955d12787b
+ARG REGIONHOP_VERSION=v1.32.2
+ARG REGIONHOP_SHA256_AMD64=9bf41aaebef05b12eee74281c63c230c1b9cd456d05b3184811cc2a4f7a00d9c
+ARG REGIONHOP_SHA256_ARM64=de32a70d1d96beea924524fce7f42ce2c772342008d8455da9c1ce86f89ed39e
 ARG TARGETARCH
 RUN set -eux; \
     ARCH="${TARGETARCH:-amd64}"; \

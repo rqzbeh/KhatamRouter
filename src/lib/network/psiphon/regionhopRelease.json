@@ -1,15 +1,15 @@
 {
-  "version": "v1.27.0",
+  "version": "v1.32.2",
   "assets": {
     "amd64": {
-      "url": "https://github.com/freeb5d/regionhop/releases/download/v1.27.0/regionhop-linux-amd64.tar.gz",
-      "sha256": "ff309a82f54500feb4a200590022a9ea4e8cd22de074f4cc332ed159723c5f77",
-      "size": 36476898
+      "url": "https://github.com/freeb5d/regionhop/releases/download/v1.32.2/regionhop-linux-amd64.tar.gz",
+      "sha256": "9bf41aaebef05b12eee74281c63c230c1b9cd456d05b3184811cc2a4f7a00d9c",
+      "size": 44970742
     },
     "arm64": {
-      "url": "https://github.com/freeb5d/regionhop/releases/download/v1.27.0/regionhop-linux-arm64.tar.gz",
-      "sha256": "88ef27ca2ddb5cc33f3bfccd4732bbd7bca31039e7b9d6c25586b7955d12787b",
-      "size": 33105059
+      "url": "https://github.com/freeb5d/regionhop/releases/download/v1.32.2/regionhop-linux-arm64.tar.gz",
+      "sha256": "de32a70d1d96beea924524fce7f42ce2c772342008d8455da9c1ce86f89ed39e",
+      "size": 40813816
     }
   }
 }
